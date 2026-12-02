@@ -21,7 +21,8 @@ items = [
     newItem("towel"),
     newItem("undie"),
     newItem("sock"),
-    newItem("shirt")
+    newItem("shirt"),
+    newItem("pijama")
 ]
 
 breakfast = [
@@ -80,7 +81,7 @@ if swimmers > 0
 end
 
  for i in items 
-    if i.packed == false && i.num == 1 && i.name == "shoe"
+    if i.packed == false && i.num == 1 && (i.name == "shoe" || i.name == "pijama")
         puts "bring #{i.name}s"
     elsif i.packed == false && i.num == 1
         puts "bring #{i.name}"
@@ -97,7 +98,7 @@ while userInput != "exit" && items.any? { |i| !i.packed}
         if userInput == i.name 
             i.packed = true
         end
-        if i.packed == false && i.num == 1 && i.name == "shoe"
+        if i.packed == false && i.num == 1 && (i.name == "shoe" || i.name == "pijama")
             puts "bring #{i.name}s"
         elsif i.packed == false && i.num == 1
             puts "bring #{i.name}"
@@ -106,7 +107,6 @@ while userInput != "exit" && items.any? { |i| !i.packed}
         end
     end
 
-    # puts "\n #{items} \n"
     userInput = gets.chomp
 end
 

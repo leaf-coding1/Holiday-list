@@ -27,6 +27,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
         OUTPUT
@@ -34,7 +35,7 @@ class MainTest < Minitest::Test
         assert_equal expectedOutput.inspect, stdout.inspect
     end
     def test_ticking_off_correct
-        input = "2\n0\n0\n0\n0\n0\nn\nbelt\nshampoo\nsoap\nlip cream\ntooth brush\ntooth paste\nconditioner\nhair brush\ndeodorant\nphone charger\nshaver\ntowel\nundie\nsock\nshirt\npanadol\nantibiotics\nexit\n"
+        input = "2\n0\n0\n0\n0\n0\nn\nbelt\nshampoo\nsoap\nlip cream\ntooth brush\ntooth paste\nconditioner\nhair brush\ndeodorant\nphone charger\nshaver\ntowel\nundie\nsock\nshirt\npijama\npanadol\nantibiotics\nexit\n"
         expectedOutput = <<~OUTPUT
             How many nights are you there?
             How many pants?
@@ -58,6 +59,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -75,6 +77,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -91,6 +94,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -106,6 +110,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -120,6 +125,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -133,6 +139,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -145,6 +152,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -156,6 +164,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -166,6 +175,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -175,6 +185,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -183,6 +194,7 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -190,21 +202,29 @@ class MainTest < Minitest::Test
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
             number of undies is 2
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
             number of socks is 2
             number of shirts is 2
+            bring pijamas
             bring panadol
             bring antibiotics
 
             number of shirts is 2
+            bring pijamas
+            bring panadol
+            bring antibiotics
+
+            bring pijamas
             bring panadol
             bring antibiotics
 
@@ -219,7 +239,7 @@ class MainTest < Minitest::Test
     end
 
     def test_ticking_off_with_extras
-        input = "4\n1\n1\n1\n1\n1\nY\nbelt\nshampoo\nsoap\nlip cream\ntooth brush\ntooth paste\nconditioner\nhair brush\ndeodorant\nphone charger\nshaver\ntowel\nundie\nsock\nshirt\npanadol\nantibiotics\ncereal\nmilk\npant\nshort\nshoe\njacket\nbeach towel\nsun cream\nexit\n"
+        input = "4\n1\n1\n1\n1\n1\nY\nbelt\nshampoo\nsoap\nlip cream\ntooth brush\ntooth paste\nconditioner\nhair brush\ndeodorant\nphone charger\nshaver\ntowel\nundie\nsock\nshirt\npijama\npanadol\nantibiotics\ncereal\nmilk\npant\nshort\nshoe\njacket\nbeach towel\nsun cream\nexit\n"
         expectedOutput = <<~OUTPUT
             How many nights are you there?
             How many pants?
@@ -243,6 +263,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -268,6 +289,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -292,6 +314,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -315,6 +338,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -337,6 +361,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -358,6 +383,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -378,6 +404,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -397,6 +424,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -415,6 +443,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -432,6 +461,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -448,6 +478,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -463,6 +494,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -477,6 +509,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -490,6 +523,7 @@ class MainTest < Minitest::Test
 
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -502,6 +536,19 @@ class MainTest < Minitest::Test
             bring sun cream
 
             number of shirts is 4
+            bring pijamas
+            bring panadol
+            bring antibiotics
+            bring cereal
+            bring milk
+            bring pant
+            bring short
+            bring shoes
+            bring jacket
+            bring beach towel
+            bring sun cream
+
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -584,7 +631,7 @@ class MainTest < Minitest::Test
     end
 
     def test_ticking_off_with_2_extras
-        input = "4\n2\n2\n2\n2\n2\nY\nbelt\nshampoo\nsoap\nlip cream\ntooth brush\ntooth paste\nconditioner\nhair brush\ndeodorant\nphone charger\nshaver\ntowel\nundie\nsock\nshirt\npanadol\nantibiotics\ncereal\nmilk\npant\nshort\nshoe\njacket\nbeach towel\nsun cream\nexit\n"
+        input = "4\n2\n2\n2\n2\n2\nY\nbelt\nshampoo\nsoap\nlip cream\ntooth brush\ntooth paste\nconditioner\nhair brush\ndeodorant\nphone charger\nshaver\ntowel\nundie\nsock\nshirt\npijama\npanadol\nantibiotics\ncereal\nmilk\npant\nshort\nshoe\njacket\nbeach towel\nsun cream\nexit\n"
         expectedOutput = <<~OUTPUT
             How many nights are you there?
             How many pants?
@@ -608,6 +655,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -633,6 +681,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -657,6 +706,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -680,6 +730,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -702,6 +753,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -723,6 +775,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -743,6 +796,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -762,6 +816,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -780,6 +835,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -797,6 +853,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -813,6 +870,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -828,6 +886,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -842,6 +901,7 @@ class MainTest < Minitest::Test
             number of undies is 4
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -855,6 +915,7 @@ class MainTest < Minitest::Test
 
             number of socks is 4
             number of shirts is 4
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
@@ -867,6 +928,19 @@ class MainTest < Minitest::Test
             bring sun cream
 
             number of shirts is 4
+            bring pijamas
+            bring panadol
+            bring antibiotics
+            bring cereal
+            bring milk
+            number of pants is 2
+            number of shorts is 2
+            number of shoes is 2
+            number of jackets is 2
+            bring beach towel
+            bring sun cream
+
+            bring pijamas
             bring panadol
             bring antibiotics
             bring cereal
