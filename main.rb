@@ -29,22 +29,22 @@ breakfast = [
     newItem("milk")
 ]
 
-items.concat(File.readlines("medicine.txt", chomp: true).map do |line| name = line
+items.concat(File.readlines("example_medicine.txt", chomp: true).map do |line| name = line
     newItem(name)
 end
 )
 
-puts "How many nights are you there? "
+puts "How many nights are you there?"
 days = Integer(gets.chomp)
-puts "How many pants? "
+puts "How many pants?"
 pants = Integer(gets.chomp)
-puts "How many shorts? "
+puts "How many shorts?"
 shorts = Integer(gets.chomp)
-puts "How many shoes do you need? "
+puts "How many shoes do you need?"
 shoes = Integer(gets.chomp)
-puts "How many jackets are you taking? "
+puts "How many jackets are you taking?"
 jackets = Integer(gets.chomp)
-puts "How many swimmers are you taking? "
+puts "How many swimmers are you taking?"
 swimmers = Integer(gets.chomp)
 puts "Do you need to bring breakfast? (Y/N)"
 breakfast_response = gets.chomp 
@@ -80,7 +80,9 @@ if swimmers > 0
 end
 
  for i in items 
-    if i.packed == false && i.num == 1
+    if i.packed == false && i.num == 1 && i.name == "shoe"
+        puts "bring #{i.name}s"
+    elsif i.packed == false && i.num == 1
         puts "bring #{i.name}"
     elsif i.packed == false
         puts "number of #{i.name}s is #{i.num}"
@@ -89,18 +91,22 @@ end
 
 userInput = gets.chomp
 
-while userInput != "exit"
+while userInput != "exit" && items.any? { |i| !i.packed}
+    puts "\n"
     for i in items 
         if userInput == i.name 
             i.packed = true
         end
-        if i.packed == false && i.num == 1
+        if i.packed == false && i.num == 1 && i.name == "shoe"
+            puts "bring #{i.name}s"
+        elsif i.packed == false && i.num == 1
             puts "bring #{i.name}"
         elsif i.packed == false
             puts "number of #{i.name}s is #{i.num}"
         end
     end
-    puts ""
+
+    # puts "\n #{items} \n"
     userInput = gets.chomp
 end
 
